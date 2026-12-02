@@ -48,7 +48,7 @@ mkdir -p "$(dirname "$DEST")" "$STATE_DIR" "$LOG_DIR"
 tmpfile="$(mktemp)"
 trap 'rm -f "$tmpfile"' EXIT
 
-DATABASE_URL_VAL="${DATABASE_URL:-postgres://postgres:postgres@localhost:5432/brain}"
+DATABASE_URL_VAL="${DATABASE_URL:-postgres://brain:brain@localhost:5433/brain}"
 ANTHROPIC_KEY_VAL="${ANTHROPIC_API_KEY:-}"
 OPENAI_KEY_VAL="${OPENAI_API_KEY:-}"
 

@@ -186,7 +186,7 @@ data.
 
 ## Environment
 
-Copy `.env.example` to `.env` if your local Postgres isn't at the default `postgres://postgres:postgres@localhost:5432/brain`.
+Copy `.env.example` to `.env` if your local Postgres isn't at the default `postgres://brain:brain@localhost:5433/brain`.
 
 The `brain init` command writes config to `~/.config/brain/config.toml`. To
 change embedder:
