@@ -22,5 +22,5 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      # turbo test depends on build (typecheck included); all tests are offline.
+      - run: pnpm build
       - run: pnpm test
